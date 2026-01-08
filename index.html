@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head><link rel="stylesheet" href="style.css">
+
+<meta charset="UTF-8">
+<title>Toko Hijab Sabilla</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>🧕 TOKO HIJAB SABILLA</h1>
+<p class="deskripsi-toko">
+Sabilla Hijab adalah toko online yang menyediakan berbagai macam hijab berkualitas dengan desain modern, nyaman dipakai, dan harga terjangkau. Produk kami cocok digunakan untuk aktivitas sehari-hari, kuliah, kerja, maupun acara formal.
+</p>
+<p class="deskripsi-toko">
+Kami menyediakan berbagai pilihan hijab seperti hijab pashmina, hijab segi empat, dan hijab instan dengan bahan lembut, tidak panas, mudah dibentuk, serta tersedia dalam beragam warna menarik.
+</p>
+
+<h2>Menu Produk</h2>
+<div class="produk">
+  <div class="item">
+    <img src="pashminna.jpg" class="product-img">
+    <h3>Hijab Pashmina</h3>
+    <p>Bahan lembut, nyaman dipakai sehari-hari</p>
+    <p>Harga: Rp35.000</p>
+    <button onclick="add('Hijab Pashmina',35000)">Pesan</button>
+  </div>
+  <div class="item">
+    <img src="segiempat.jpg" class="product-img">
+    <h3>Hijab Segi Empat</h3>
+    <p>Mudah dibentuk dan cocok untuk formal</p>
+    <p>Harga: Rp30.000</p>
+    <button onclick="add('Hijab Segi Empat',30000)">Pesan</button>
+  </div>
+  <div class="item">
+    <img src="instann.jpg" class="product-img">
+    <h3>Hijab Instan</h3>
+    <p>Praktis langsung pakai, anti ribet</p>
+    <p>Harga: Rp40.000</p>
+    <button onclick="add('Hijab Instan',40000)">Pesan</button>
+  </div>
+</div>
+
+<h2>Menu Transaksi</h2>
+<ul id="cart"></ul>
+<p>Total: Rp <span id="total">0</span></p>
+
+<h3>Data Pembeli</h3>
+<input type="text" id="nama" placeholder="Nama"><br><br>
+<input type="text" id="alamat" placeholder="Alamat"><br><br>
+<select id="bayar">
+<option>Transfer Bank</option>
+<option>COD</option>
+<option>E-Wallet</option>
+</select><br><br>
+
+<button onclick="checkout()">Bayar</button>
+
+<script src="script.js"></script>
+<hr>
+
+<h2>🛒 Keranjang Belanja</h2>
+<ul id="keranjang"></ul>
+
+<p><b>Total: Rp <span id="total">0</span></b></p>
+
+<button onclick="bayar()">Bayar</button>
+
+</body>
+</html>
